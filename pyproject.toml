@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecgravity"
+version = "0.1.0"
+description = "Computer-algebra reproduction and audit of arXiv:2611.33278 (Einstein-Cartan gravity and the conformal mode problem)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["sympy>=1.12", "numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["ecgravity"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
